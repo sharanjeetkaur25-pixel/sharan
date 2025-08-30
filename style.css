@@ -1,0 +1,66 @@
+*{font-style: italic;
+   background-color:blanchedalmond; 
+}
+h1{
+  color: maroon;
+  text-align: center;
+  font-size: 110px;
+  text-decoration: underline;
+  font-weight: lighter;
+  background-color: burlywood;
+}
+.recipes {
+          border-radius: 15px;
+          display: inline-block;
+          margin-right: 20px;
+        ;
+        }
+.recipes img{
+              height: 600px;
+              width: 400px;
+              border-radius: 14px;
+              border: 10px solid burlywood; 
+              
+
+}
+h2{
+  color: maroon;
+  text-decoration: underline;
+}
+h3{
+  color:brown;
+  text-decoration: underline;
+}
+ul{
+  color: darkred;
+  font-weight: bolder;
+}
+footer{
+  text-align: center;
+  font-size: 50px;
+  font-weight: lighter;
+  color: maroon;
+  background-color: burlywood;
+}
+img:hover{
+     transform:scale(1.02); 
+     box-shadow: 0 8px 25px;
+}
+li:hover{
+  transform:scale(1.02); 
+  box-shadow: 0 8px 25px;
+}
+h1:hover{
+    transform:scale(1.02); 
+    box-shadow: 0 8px 25px;
+  }
+h2:hover{
+    transform:scale(1.02); 
+    box-shadow: 0 8px 25px;
+}
+h3:hover{
+    transform:scale(1.02); 
+    box-shadow: 0 8px 25px
+}
+
+
